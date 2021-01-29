@@ -1,5 +1,6 @@
 [Version 0.5.7]
 * Démarrage plus rapide
+* Ajout d'un bouton pour faire des point de restauration
 * Correction sauvegarde rapport
 * Ajout des variables d'environnement
 * Possibilité d'ajouter des fonctions plus facilement
