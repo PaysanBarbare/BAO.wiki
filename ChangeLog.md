@@ -1,3 +1,11 @@
+[Version 0.5.7]
+* Démarrage plus rapide
+* Correction sauvegarde rapport
+* Ajout des variables d'environnement
+* Possibilité d'ajouter des fonctions plus facilement
+* Ajout d'une règle dans le pare feu pour ne pas avoir à autoriser au moment de l'envoie du rapport par FTP
+* Suppression complète des raccourcis créé par BAO sur le bureau
+
 [Version 0.5.6]
 * Ajout bouton "Scripts"
 * Légère modification de l'interface
