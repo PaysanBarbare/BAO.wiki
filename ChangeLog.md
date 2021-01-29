@@ -7,6 +7,7 @@
 * Suppression complète des raccourcis créé par BAO sur le bureau
 * Ajout d'un bouton pour passer en mode Technicien/Client
 * Ajout d'un script pour afficher les clés WiFi
+* Possibilité d'ajouté des exécutables et des dossiers dans "Scripts et Outils"
 
 [Version 0.5.6]
 * Ajout bouton "Scripts"
