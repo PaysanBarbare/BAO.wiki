@@ -5,6 +5,8 @@
 * Possibilité d'ajouter des fonctions plus facilement
 * Ajout d'une règle dans le pare feu pour ne pas avoir à autoriser au moment de l'envoie du rapport par FTP
 * Suppression complète des raccourcis créé par BAO sur le bureau
+* Ajout d'un bouton pour passer en mode Technicien/Client
+* Ajout d'un script pour afficher les clés WiFi
 
 [Version 0.5.6]
 * Ajout bouton "Scripts"
