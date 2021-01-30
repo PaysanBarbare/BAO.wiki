@@ -1,3 +1,12 @@
+[Version 0.5.8]
+* Ajout de l'éspace disque libre et ram libre en base de la fenêtre
+* Inidication espace libre au moment de la désinstallation
+* Ajout d'un sous menu pour ajouter des informations de suivi
+* Correction point de restauration en double
+* Nouveau menu logiciel regroupant tous les liens
+* Possibilité d'ajouter des raccourcis vers ses dossiers, fichiers, partages réseau dans le menu favoris
+* Ajout du script "SupprimerTuilesW10.ps1" conseillé par CPS31
+
 [Version 0.5.7]
 * Démarrage plus rapide
 * Ajout d'un bouton pour faire des point de restauration
