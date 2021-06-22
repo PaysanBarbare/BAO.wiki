@@ -1,3 +1,10 @@
+[Version 0.6.0]
+* Changement exe en a3x (évite la détection par les antivirus)
+* Enregistrement de la liste des programmes désinstallés en début d'intervention
+* Décompression automatique de webbrowserpassview avec le mot de passe
+* Possibilité de supprimer un code de suivi en tech
+* Script pour redémarrer DWAgent après AdwCleaner
+
 [Version 0.5.8]
 * Ajout de l'éspace disque libre et ram libre en base de la fenêtre
 * Inidication espace libre au moment de la désinstallation
