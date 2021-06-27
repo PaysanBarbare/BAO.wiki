@@ -1,3 +1,10 @@
+[Version 0.6.1]
+* Décompression ISO quand BAO est sur un partage se fait sur le partage et non sur le pc
+* Ajout d'exceptions dans le pare feu Windows suite au changement exe->a3x
+* Retour à une seule version 32bits (j'avais ajouté la version 64 bits pour limiter la détection par les antivirus)
+* Ajout de liens
+* Correction "infos sauvegarde.txt
+
 [Version 0.6.0]
 * Changement exe en a3x (évite la détection par les antivirus)
 * Enregistrement de la liste des programmes désinstallés en début d'intervention
